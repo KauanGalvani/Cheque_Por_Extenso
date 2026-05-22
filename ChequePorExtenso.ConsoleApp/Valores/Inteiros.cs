@@ -4,7 +4,7 @@ public static class ValoresInteiros
 {
     public static string NumerosInteiros(int valorDeEntrada)
     {
-        Dictionary<int, string> valorPorExtensoDeCentavos = new Dictionary<int, string>()
+        Dictionary<int, string> valorPorExtensoDeInteiro = new Dictionary<int, string>()
         {
             { 1, "um" },
             { 2, "dois" },
@@ -17,7 +17,8 @@ public static class ValoresInteiros
             { 9, "nove" }
         };
 
-        string valor = valorPorExtensoDeCentavos[Convert.ToInt32(valorDeEntrada)];
+        string valor = valorPorExtensoDeInteiro[Convert.ToInt32(valorDeEntrada)];
+
         return valor;
     }
 }

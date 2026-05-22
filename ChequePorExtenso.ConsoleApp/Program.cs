@@ -11,7 +11,7 @@ class Program
             Console.Clear();
 
             Console.WriteLine("Digite o valor:");
-            double valorDeEntrada = Convert.ToDouble(Console.ReadLine());
+            decimal valorDeEntrada = Convert.ToDecimal(Console.ReadLine());
 
             ApresentarPorExtenso.NumerosEscritosPorEstenso(valorDeEntrada);
         }

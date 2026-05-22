@@ -3,7 +3,7 @@ namespace ChequePorExtenso.ConsoleApp.Valores;
 public static class ValoresDeDesena
 {
 
-    public static string DesenaPorExtenso(double valorDeEntrada)
+    public static string DesenaPorExtenso(decimal valorDeEntrada)
     {
         Dictionary<int, string> valorPorExtensoDeDesena = new Dictionary<int, string>()
         {
