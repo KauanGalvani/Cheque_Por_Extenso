@@ -1,3 +1,5 @@
+namespace ChequePorExtenso.ConsoleApp.Valores;
+
 public static class NumbersTeen
 {
     public static string NumbersTeenPorExtenso(decimal valorDeEntrada)

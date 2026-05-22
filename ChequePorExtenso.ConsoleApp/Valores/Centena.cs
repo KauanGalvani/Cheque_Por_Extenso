@@ -1,10 +1,12 @@
+namespace ChequePorExtenso.ConsoleApp.Valores;
+
 public static class Centena
 {
     public static string CentenaPorExtenso(decimal valorDeEntrada)
     {
-        Dictionary<int, string> valorPorExtensoDeDesena = new Dictionary<int, string>()
+        Dictionary<int, string> valorPorExtensoDeCentena = new Dictionary<int, string>()
         {
-            { 100, "cem" },
+            { 100, "cento" },
             { 200, "duzentos" },
             { 300, "trezentos" },
             { 400, "quatrocentos" },
@@ -14,8 +16,7 @@ public static class Centena
             { 800, "oitocentos" },
             { 900, "novecentos" }
         };
-
-        string valorDesena = valorPorExtensoDeDesena[Convert.ToInt32(valorDeEntrada)];
-        return valorDesena;
+        string valorCentena = valorPorExtensoDeCentena[Convert.ToInt32(valorDeEntrada)];
+        return valorCentena;
     }
 }
