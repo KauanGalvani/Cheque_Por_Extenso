@@ -1,4 +1,4 @@
-namespace ChequePorExtenso.ConsoleApp.Valores;
+namespace ChequePorExtenso.ConsoleApp.MultiValoresDeCentavos;
 
 public static class ValoresDeCentavos
 {
@@ -17,16 +17,16 @@ public static class ValoresDeCentavos
             {9, "nove" }
         };
 
-        string valor = valorPorExtensoDeCentavos[valorDeEntrada] + " Centavos";
+        string valor = string.Empty;
 
-        // if (valorDeEntrada <= 1)
-        // {
-        //     valor = valorPorExtensoDeCentavos[valorDeEntrada] + " Centavo";
-        // }
-        // else if (valorDeEntrada > 0 && valorDeEntrada < 1)
-        // {
-        //    return valor = valorPorExtensoDeCentavos[valorDeEntrada] + " Centavos";
-        // }
+        if (valorDeEntrada == 1)
+        {
+            return valor = valorPorExtensoDeCentavos[Convert.ToInt32(valorDeEntrada)] + " centavo";
+        }
+        else if (valorDeEntrada >= 2)
+        {
+            return valor = valorPorExtensoDeCentavos[valorDeEntrada] + " centavos";
+        }
 
         return valor;
     }
