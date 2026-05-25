@@ -145,7 +145,7 @@ public static class SeparandoValores
     {
         string apresentarValores = string.Empty;
 
-        if (valorDeEntrada % 1000 != 0 && valorDeEntrada <= 9_000)
+        if (valorDeEntrada % 1000 != 0 && valorDeEntrada <= 9_999)
         {
             decimal valorRecebido = valorDeEntrada / 1000m;
             decimal valorExtraidoCentena = (decimal)((valorRecebido * 1000) % 1000);
@@ -170,7 +170,7 @@ public static class SeparandoValores
             string valorDeDesena = ValoresDeDesena.DesenaPorExtenso(valorDesena);
             string valorUnidade = ValoresInteiros.NumerosInteiros(Convert.ToInt32(valorExtraidoInteiro));
 
-            if (valorRecebido == 1)
+            if (Convert.ToInt32(valorRecebido) == 1)
             {
                 return apresentarValores = ($"mil {valorCentenaPorExtenso} e {valorDeDesena} e {valorUnidade}");
             }
@@ -183,3 +183,5 @@ public static class SeparandoValores
         // return apresentarValores = ($"{valor} mil");
     }
 }
+
+//adicionar validadores de numeros 0 e tbmm adicionar do 11 ao 19
